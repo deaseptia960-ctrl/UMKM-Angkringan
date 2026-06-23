@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angkringan Modern - Angkringan XXI</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-color: #2c1b11; /* Cokelat gelap khas angkringan */
+            --accent-color: #e67e22;  /* Oranye hangat hangat kuku/arang */
+            --light-bg: #fdfaf6;      /* Krem estetik */
+            --dark-bg: #1a110b;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--light-bg);
+            color: #333;
+            scroll-behavior: smooth;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: rgba(44, 27, 17, 0.95) !important;
+            backdrop-filter: blur(5px);
+        }
+        .navbar-brand, .nav-link {
+            color: #fff !important;
+        }
+        .nav-link:hover, .nav-link.active {
+            color: var(--accent-color) !important;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.7)), 
+                        url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+        .hero-title span {
+            color: var(--accent-color);
+        }
+
+        /* Section Styling */
+        .section-padding {
+            padding: 80px 0;
+        }
+        .section-title {
+            position: relative;
+            margin-bottom: 50px;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+        .section-title::after {
+            content: '';
+            width: 60px;
+            height: 3px;
+            background-color: var(--accent-color);
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* Menu / Tentang Card */
+        .card-menu {
+            border: none;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+            background: #fff;
+        }
+        .card-menu:hover {
+            transform: translateY(-10px);
+        }
+        .card-menu img {
+            height: 220px;
+            object-fit: cover;
+        }
+
+        /* Pembayaran */
+        .payment-box {
+            background: #fff;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+        .payment-icon {
+            font-size: 2.5rem;
+            color: var(--accent-color);
+            margin-bottom: 15px;
+        }
+
+        /* Footer & Kontak */
+        footer {
+            background-color: var(--dark-bg);
+            color: #b5a499;
+        }
+        .social-icons a {
+            color: #fff;
+            font-size: 1.5rem;
+            margin: 0 10px;
+            transition: 0.3s;
+        }
+        .social-icons a:hover {
+            color: var(--accent-color);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#beranda"><i class="fa-solid fa-fire-blur text-warning me-2"></i>ANGKRINGAN <span style="color: var(--accent-color);">XXI</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-link"><a class="nav-link active" href="#beranda">Beranda</a></li>
+                    <li class="nav-link"><a class="nav-link" href="#tentang">Tentang Kami</a></li>
+                    <li class="nav-link"><a class="nav-link" href="#pembayaran">Pembayaran</a></li>
+                    <li class="nav-link"><a class="nav-link" href="#kontak">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="beranda" class="hero-section">
+        <div class="container animate__animated animate__fadeIn">
+            <h1 class="hero-title">Nongkrong Lokal,<br>Vibe <span>Modern</span></h1>
+            <p class="lead my-4">Menikmati sego kucing dan sate-satean dengan kenyamanan premium dan rasa autentik.</p>
+            <a href="#tentang" class="btn btn-warning btn-lg px-4 py-2 fw-bold text-white rounded-pill" style="background-color: var(--accent-color); border: none;">Eksplor Menu</a>
+        </div>
+    </section>
+
+    <section id="tentang" class="section-padding container">
+        <h2 class="text-center section-title">Tentang & Menu Kami</h2>
+        <p class="text-center text-muted mb-5">Kami membawa konsep angkringan tradisional ke level yang lebih bersih, estetik, dan nyaman untuk tempat berkumpulnya generasi masa kini.</p>
+        
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card card-menu">
+                    <img src="https://images.unsplash.com/photo-1608897013039-887f21d8c804?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Sego Kucing">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold">Sego Kucing Premium</h5>
+                        <p class="card-text text-muted">Nasi bungkus mini dengan varian teri balado, oseng tempe, dan sambal nagih.</p>
+                        <span class="badge bg-dark">Rp 5.000</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card card-menu">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Sate-satean">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold">Aneka Sate Bakar</h5>
+                        <p class="card-text text-muted">Sate usus, sate telur puyuh, dan kikil yang dibakar dengan bumbu madu spesial.</p>
+                        <span class="badge bg-dark">Rp 3.000 / tusuk</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card card-menu">
+                    <img src="https://images.unsplash.com/photo-1536256263959-770b48d82b0a?auto=format&fit=crop&w=500&q=80" class="card-img-top" alt="Kopi Jos">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold">Kopi Jos & Susu Jahe</h5>
+                        <p class="card-text text-muted">Minuman penghangat malam murni dari rempah pilihan dan arang membara.</p>
+                        <span class="badge bg-dark">Rp 7.000</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pembayaran" class="section-padding" style="background-color: #f4eee8;">
+        <div class="container">
+            <h2 class="text-center section-title">Metode Pembayaran</h2>
+            <p class="text-center text-muted mb-5">Meskipun seleranya lokal, sistem transaksi kami sudah mendukung kepraktisan digital modern.</p>
+            
+            <div class="row text-center g-4 justify-content-center">
+                <div class="col-md-3">
+                    <div class="payment-box">
+                        <i class="fa-solid fa-money-bill-wave payment-icon"></i>
+                        <h5>Tunai / Cash</h5>
+                        <p class="small text-muted">Tetap menerima pembayaran konvensional.</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="payment-box">
+                        <i class="fa-solid fa-qrcode payment-icon"></i>
+                        <h5>QRIS & E-Wallet</h5>
+                        <p class="small text-muted">Scan cepat lewat GoPay, OVO, Dana, atau LinkAja.</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="payment-box">
+                        <i class="fa-solid fa-credit-card payment-icon"></i>
+                        <h5>Transfer Bank</h5>
+                        <p class="small text-muted">Mendukung Mobile Banking utama (BCA, Mandiri, BRI).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="kontak" class="pt-5 pb-4">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-5">
+                    <h4 class="fw-bold text-white mb-3">ANGKRINGAN XXI</h4>
+                    <p>Tempat terbaik menikmati malam, berbincang santai, dan menikmati hidangan merakyat dengan suasana modern dan higienis.</p>
+                    <div class="social-icons mt-4">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <h5 class="text-white mb-3">Jam Operasional</h5>
+                    <ul class="list-unstyled text-muted">
+                        <li>Setiap Hari: 17.00 - 02.00 WIB</li>
+                        <li>Live Music: Jumat & Sabtu Malam</li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="text-white mb-3">Lokasi Kami</h5>
+                    <p class="text-muted"><i class="fa-solid fa-map-marker-alt text-danger me-2"></i> Jl. Senopati Estetik No. 45, Yogyakarta</p>
+                    <p class="text-muted"><i class="fa-solid fa-phone me-2"></i> +62 812-3456-7890</p>
+                </div>
+            </div>
+            <hr class="mt-4 mb-3" style="border-color: #443226;">
+            <div class="text-center small text-muted">
+                &copy; 2026 Angkringan XXI Modern. All Rights Reserved. Built with <i class="fa-solid fa-heart text-danger"></i>.
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Fitur JavaScript sederhana untuk mengubah menu aktif pada navbar saat di-scroll
+        const sections = document.querySelectorAll("section, footer");
+        const navLi = document.querySelectorAll(".nav-link a");
+
+        window.addEventListener("scroll", () => {
+            let current = "";
+            sections.forEach((section) => {
+                const sectionTop = section.offsetTop;
+                if (pageYOffset >= sectionTop - 150) {
+                    current = section.getAttribute("id");
+                }
+            });
+
+            navLi.forEach((a) => {
+                a.classList.remove("active");
+                if (a.getAttribute("href").includes(current)) {
+                    a.classList.add("active");
+                }
+            });
+        });
+    </script>
+</body>
+</html>
